@@ -1,7 +1,6 @@
 # license-auditor
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-license-auditor)](https://pypi.org/project/trysac-license-auditor/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-license-auditor)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u068-license-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u068-license-auditor/actions/workflows/ci.yml)
 
 Audit dependency licenses against an allowlist policy with SPDX license expressions, PEP 639 metadata and conservative classifier mapping.
@@ -14,10 +13,12 @@ Teams discover a copyleft or unknown license in their dependencies only during a
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-license-auditor
+pip install "git+https://github.com/Trysac/u068-license-auditor"
 # or
-uv add trysac-license-auditor
+uv add "git+https://github.com/Trysac/u068-license-auditor"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
