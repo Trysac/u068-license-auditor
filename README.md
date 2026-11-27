@@ -79,10 +79,6 @@ Exit codes: `0` all packages pass, `1` any denied package (or unknown when `unkn
 
 An id listed in both `allow` and `deny` is an invalid policy.
 
-### Why not pip-licenses?
-
-The specification does not name a best-known alternative, so this section is omitted.
-
 ## Security
 
 See [docs/SECURITY.md](docs/SECURITY.md) for the threat model and limits.
